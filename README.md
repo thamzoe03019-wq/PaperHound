@@ -3,7 +3,7 @@
 PaperHound is a lightweight Python tool that queries the Crossref API for recent biomedical and machine learning research papers, filters out review articles, and organizes matching studies by topic. I built it to automate weekly literature tracking via email while offering an easy desktop launcher to share results with colleagues.
 
 ## Folder Structure
-- `weekly_digest.py` — Headless script designed for scheduled weekly email digests via Gmail SMTP
+- `weekly_email.py` — Headless script designed for scheduled weekly email digests via Gmail SMTP
 - `PaperHoundApp.py` — Minimal Tkinter desktop application that fetches recent papers and opens a styled HTML report in your browser
 - `requirements.txt` — Required third-party Python dependencies
 
